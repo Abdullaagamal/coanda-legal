@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حذف حساب Coanda Academy أو Coanda Swimmer</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https: http://127.0.0.1:*; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <link rel="stylesheet" href="../legal.css">
+  <script type="module" src="../deletion.mjs"></script>
+</head>
+<body>
+  <header><a href="../" class="brand">Coanda</a>
+    <a href="../en/account-deletion/" id="alternate-language" lang="en">English</a>
+  </header>
+  <main>
+    <h1>حذف حساب Coanda Academy أو Coanda Swimmer</h1>
+    <section class="request" aria-labelledby="request-title">
+  <h2 id="request-title">طلب حذف حساب Coanda</h2>
+  <p id="request-status" role="status">يمكنك إرسال طلبك بالبريد.</p>
+  <form id="deletion-form" method="post" hidden>
+    <label for="deletion-app">التطبيق</label>
+    <select id="deletion-app"><option value="academy">Coanda Academy</option><option value="swimmer">Coanda Swimmer</option></select>
+    <label for="email">البريد الإلكتروني للحساب</label>
+    <input id="email" type="email" required maxlength="254" autocomplete="username">
+    <label for="password">كلمة المرور الحالية</label>
+    <input id="password" type="password" required maxlength="1024" autocomplete="current-password">
+    <label class="confirm"><input type="checkbox" id="confirm"> أؤكد طلبي حذف حسابي وبياناته.</label>
+    <div class="actions">
+      <button name="action" value="request" type="submit">إرسال طلب الحذف</button>
+      <button name="action" value="status" type="submit">تحقق من حالة الطلب</button>
+      <button name="action" value="finish" type="submit" hidden>إكمال حذف الحساب</button>
+    </div>
+  </form>
+  <p><a href="mailto:coandaacademy@gmail.com?subject=Coanda%20account%20deletion">إرسال طلب حذف الحساب بالبريد</a></p>
+</section>
+    <section><h2>طريقة الطلب</h2><p>استخدم النموذج في هذه الصفحة أو افتح «الخصوصية والحساب» ثم «حذف الحساب» من التطبيق. بعد التحقق بكلمة المرور والتأكيد يحاول النظام تنفيذ الحذف. احتفظ بالرقم المرجعي الذي يظهر لك.</p></section>
+<section><h2>التحقق والمساعدة</h2><p>لو فقدت الوصول أو بتستخدم تحققًا إضافيًا أو ظهر إن الطلب يحتاج مراجعة، اكتب إلى coandaacademy@gmail.com. اذكر Coanda Academy أو Coanda Swimmer وبريد الحساب ورقم الطلب إن وجد. ابعت من غير كلمة المرور أو أي رمز تحقق.</p></section>
+<section><h2>ما يُحذف وما قد يبقى</h2><p>يزيل إتمام الحذف تسجيل الدخول والملف الشخصي والارتباطات وإشعارات الحساب ورموزه. يمكن أن يلزم نقل إدارة الأكاديمية أو إغلاقها أو مراجعة تدريب متبقٍ أو تسليم المهام أو الملفات. قد تحتفظ الأكاديمية بسجلات مستقلة لازمة للحضور أو التحصيل أو الرواتب أو التزاماتها القانونية. يحتفظ كواندا بإيصال بدون معرّف حساب لمدة 12 شهرًا للمتابعة.</p></section>
+  </main>
+  <footer><nav aria-label="الوثائق القانونية"><a href="../academy-privacy/">سياسة خصوصية Coanda Academy</a>
+<a href="../academy-terms/">شروط استخدام Coanda Academy</a>
+<a href="../swimmer-privacy/">سياسة خصوصية Coanda Swimmer</a>
+<a href="../swimmer-terms/">شروط استخدام Coanda Swimmer</a>
+<a href="./">حذف حساب Coanda Academy أو Coanda Swimmer</a></nav></footer>
+</body>
+</html>

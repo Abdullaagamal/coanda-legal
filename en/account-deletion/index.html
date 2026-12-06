@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete a Coanda Academy or Coanda Swimmer account</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https: http://127.0.0.1:*; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <link rel="stylesheet" href="../../legal.css">
+  <script type="module" src="../../deletion.mjs"></script>
+</head>
+<body>
+  <header><a href="../" class="brand">Coanda</a>
+    <a href="../../account-deletion/" id="alternate-language" lang="ar">العربية</a>
+  </header>
+  <main>
+    <h1>Delete a Coanda Academy or Coanda Swimmer account</h1>
+    <section class="request" aria-labelledby="request-title">
+  <h2 id="request-title">Request deletion of your Coanda account</h2>
+  <p id="request-status" role="status">You can send your request by email.</p>
+  <form id="deletion-form" method="post" hidden>
+    <label for="deletion-app">App</label>
+    <select id="deletion-app"><option value="academy">Coanda Academy</option><option value="swimmer">Coanda Swimmer</option></select>
+    <label for="email">Account email</label>
+    <input id="email" type="email" required maxlength="254" autocomplete="username">
+    <label for="password">Current password</label>
+    <input id="password" type="password" required maxlength="1024" autocomplete="current-password">
+    <label class="confirm"><input type="checkbox" id="confirm"> I confirm that I want to delete my account and its data.</label>
+    <div class="actions">
+      <button name="action" value="request" type="submit">Submit deletion request</button>
+      <button name="action" value="status" type="submit">Check request status</button>
+      <button name="action" value="finish" type="submit" hidden>Complete account deletion</button>
+    </div>
+  </form>
+  <p><a href="mailto:coandaacademy@gmail.com?subject=Coanda%20account%20deletion">Request account deletion by email</a></p>
+</section>
+    <section><h2>Request deletion</h2><p>Use the form on this page, or go to Privacy and account and select Delete account in the app. After verification with your password and confirmation, we attempt deletion. Keep the reference shown after submission.</p></section>
+<section><h2>Verification and help</h2><p>If you have lost access, use additional authentication or see that your request needs review, email coandaacademy@gmail.com. Include Coanda Academy or Coanda Swimmer, the account email and any request reference. Keep your password and verification codes private.</p></section>
+<section><h2>What is deleted or retained</h2><p>Completion removes sign-in, the personal profile, account links, notifications and tokens. An academy ownership transfer or closure, remaining training, a handover or file review may require attention. Academies may retain separate attendance, collections or payroll records for necessary operational or legal purposes. Coanda retains a receipt without an account identifier for 12 months for follow-up.</p></section>
+  </main>
+  <footer><nav aria-label="Legal documents"><a href="../academy-privacy/">Coanda Academy Privacy Policy</a>
+<a href="../academy-terms/">Coanda Academy Terms of Use</a>
+<a href="../swimmer-privacy/">Coanda Swimmer Privacy Policy</a>
+<a href="../swimmer-terms/">Coanda Swimmer Terms of Use</a>
+<a href="./">Delete a Coanda Academy or Coanda Swimmer account</a></nav></footer>
+</body>
+</html>

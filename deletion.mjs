@@ -68,7 +68,7 @@ if (supabaseOrigin) {
           const instructions = {
             academy_access: ['أغلق الأكاديمية أو انقل إدارتها.', 'Close the academy or transfer its ownership.'],
             settlement: ['تواصل مع الأكاديمية لتسوية التدريب المتبقي.', 'Contact the academy to settle remaining training coverage.'],
-            staff_handover: ['تواصل مع الأكاديمية لمراجعة الحصص والعمل والمستحقات.', 'Contact the academy to resolve sessions, worked time or payables.'],
+            staff_handover: ['أُخطر مالك الأكاديمية. تبدأ المعالجة الآلية بعد سبعة أيام إذا بقي الطلب معلقًا.', 'The academy owner was notified. Automatic processing starts after seven days if the request is still pending.'],
             storage: ['تحتاج الملفات الشخصية إلى مراجعة. راسل كواندا برقم الطلب.', 'Personal files require review. Email Coanda with your request reference.'],
           }[data.reason] ?? ['الطلب يحتاج إلى مراجعة.', 'Review required.'];
           say(`${instructions[0]} الرقم المرجعي ${data.id}`, `${instructions[1]} Reference ${data.id}`);

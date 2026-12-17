@@ -1,16 +1,22 @@
+@font-face { font-family: Plex; src: url('https://coanda.app/media/arabic.woff2') format('woff2'); font-display: swap; }
 :root { color-scheme: light; font-family: system-ui, sans-serif; background: #f4f9fc; color: #152d3a; }
+:lang(ar) { font-family: Plex, system-ui, sans-serif; }
 * { box-sizing: border-box; }
 body { margin: 0; line-height: 1.65; overflow-wrap: anywhere; }
-header, main, footer { max-width: 52rem; margin-inline: auto; padding: 1.25rem; }
-header { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #cbdfe9; }
-.brand { display: inline-flex; align-items: center; background: #051822; border-radius: .55rem; padding: .25rem .65rem; }
+main { max-width: 52rem; margin-inline: auto; padding: 1.25rem; }
+header, footer { padding-inline: max(1rem, calc((100% - 1180px) / 2)); }
+header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 5.1rem; padding-block: .75rem; background: #061a23; border-bottom: 1px solid #31505a; }
+header a { color: #d9eeee; text-decoration: none; font-size: .91rem; font-weight: 600; }
+#alternate-language { border: 1px solid #31505a; border-radius: 99px; padding: .4rem .9rem; }
+.brand { display: inline-flex; align-items: center; }
 .brand img { display: block; width: clamp(94px, 24vw, 126px); height: auto; }
 h1, h2 { line-height: 1.35; }
 h1 { font-size: clamp(1.7rem, 5vw, 2.6rem); }
 h2 { font-size: 1.2rem; }
 a { color: #005b86; }
 main > a, nav > a { display: inline-block; padding: .45rem; }
-footer { border-top: 1px solid #cbdfe9; }
+footer { padding-block: 1.25rem; background: #071d26; border-top: 1px solid #31505a; }
+footer a { color: #c5e0df; font-size: .89rem; }
 .request { border: 1px solid #cbdfe9; background: #fff; border-radius: .8rem; padding: 1rem; }
 form > label, select, form > input { display: block; }
 form > label { margin-top: .85rem; }
@@ -22,3 +28,4 @@ button { background: #006391; color: #fff; cursor: pointer; }
 button[value=status] { background: #fff; color: #005b86; }
 button:disabled { opacity: .6; cursor: wait; }
 :focus-visible { outline: 3px solid #006391; outline-offset: 3px; }
+header :focus-visible, footer :focus-visible { outline-color: #8cdfed; }
